@@ -31,7 +31,7 @@ dockers:
       - "ghcr.io/{{ .Env.GITHUB_REPOSITORY }}/exporter:latest"
     goos: linux
     goarch: amd64
-    dockerfile: Dockerfile
+    dockerfile: Dockerfile.release
 
 docker_manifests:
   - name_template: "ghcr.io/{{ .Env.GITHUB_REPOSITORY }}/exporter:{{ .Version }}"

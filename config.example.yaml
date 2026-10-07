@@ -1,0 +1,8 @@
+target: "192.168.88.1"
+username: "admin"
+password: "admin"
+port: 57400
+insecure: true
+interval: 30s
+listen_addr: ":9443"
+metrics_path: "/metrics"
